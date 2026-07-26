@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Directory Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <h1>User Directory</h1>
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search name, username, or email..." aria-label="Search users">
+                <button id="sortBtn" class="btn">Sort: A-Z</button>
+                <button id="themeToggle" class="btn">🌓 Toggle Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <!-- Loading State -->
+        <div id="loading" class="status-message">
+            <div class="spinner"></div>
+            <p>Fetching users...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="error" class="status-message hidden error-text"></div>
+
+        <!-- User Grid -->
+        <div id="userGrid" class="grid-container hidden"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
