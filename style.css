@@ -155,3 +155,7 @@ input[type="text"] {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
+.card{min-width:0;overflow-wrap:anywhere}
+.controls,input[type=text]{max-width:100%}
+@media(max-width:400px){.grid-container{grid-template-columns:minmax(0,1fr)}}
+
